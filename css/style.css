@@ -1,9 +1,3 @@
-/*
-  Demli Kose Kafe - Ana Stil Dosyasi
-  Renk paleti ve temel duzen kurallari burada toplanmistir.
-*/
-
-/* Renk ve yazi degiskenleri */
 :root {
   --koyu-kahve: #4a3222;
   --orta-kahve: #6e4c36;
@@ -16,7 +10,6 @@
   --tablo-satir: #f4eee6;
 }
 
-/* Element seciciler */
 * {
   box-sizing: border-box;
 }
@@ -29,7 +22,6 @@ body {
   line-height: 1.6;
 }
 
-/* Grup secici */
 h1,
 h2,
 h3 {
@@ -64,7 +56,6 @@ iframe {
   height: auto;
 }
 
-/* Ust bolum ve menu (Flexbox) */
 .site-header {
   background-color: var(--koyu-kahve);
   border-bottom: 3px solid var(--karamel);
@@ -118,7 +109,6 @@ iframe {
   cursor: pointer;
 }
 
-/* Descendant secici */
 .ust-menu ul {
   list-style: none;
   display: flex;
@@ -137,20 +127,17 @@ iframe {
   transition: background-color 0.2s ease;
 }
 
-/* :hover pseudo-sinifi */
 .ust-menu a:hover {
   background-color: var(--orta-kahve);
   color: #ffffff;
 }
 
-/* Aktif sayfa sinifi */
 .ust-menu a.active {
   background-color: var(--karamel);
   color: #ffffff;
   font-weight: 600;
 }
 
-/* ID secici - Ana sayfa giris banneri */
 #ana-banner {
   background-color: #f1e9de;
   border-bottom: 1px solid var(--cizgi-renk);
@@ -165,7 +152,6 @@ iframe {
   max-height: 360px;
 }
 
-/* Genel bolum ve butonlar */
 .bolum {
   padding: 2.25rem 0;
 }
@@ -211,7 +197,6 @@ iframe {
   color: #ffffff;
 }
 
-/* Kart izgarasi (CSS Grid) */
 .kart-izgara {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -251,7 +236,6 @@ iframe {
   margin-bottom: 0;
 }
 
-/* Bilgi kutulari (Flexbox) */
 .bilgi-satiri {
   display: flex;
   gap: 1rem;
@@ -273,7 +257,6 @@ iframe {
   margin-bottom: 0.25rem;
 }
 
-/* Aside / yan not kutusu */
 .yan-not {
   background-color: var(--acik-kart);
   border: 1px solid var(--cizgi-renk);
@@ -282,7 +265,6 @@ iframe {
   padding: 1.1rem 1.25rem;
 }
 
-/* Ekip kartlari (CSS Grid) */
 .ekip-izgara {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -303,7 +285,6 @@ iframe {
   margin-bottom: 0.4rem;
 }
 
-/* Fiyat tablosu (hizmetler.html) */
 .tablo-sarici {
   overflow-x: auto;
   border: 1px solid var(--cizgi-renk);
@@ -360,7 +341,6 @@ iframe {
   color: var(--koyu-kahve);
 }
 
-/* Galeri (CSS Grid) */
 .galeri-izgara {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -394,7 +374,6 @@ iframe {
   color: var(--soluk-metin);
 }
 
-/* Video alani */
 .video-cerceve {
   position: relative;
   width: 100%;
@@ -414,7 +393,6 @@ iframe {
   border: 0;
 }
 
-/* Harita alani */
 .harita-cerceve {
   width: 100%;
   height: 300px;
@@ -429,7 +407,6 @@ iframe {
   border: 0;
 }
 
-/* ID secici - Iletisim formu kutusu */
 #rezervasyon-formu {
   background-color: var(--acik-kart);
   border: 1px solid var(--cizgi-renk);
@@ -453,7 +430,6 @@ iframe {
   color: var(--karamel);
 }
 
-/* Tesekkur karti */
 .tesekkur-kutu {
   max-width: 600px;
   margin: 2rem auto;
@@ -465,7 +441,6 @@ iframe {
   text-align: center;
 }
 
-/* Alt bilgi (Footer) */
 .site-footer {
   background-color: var(--koyu-kahve);
   color: #efe5d9;
@@ -492,13 +467,11 @@ iframe {
   text-decoration: underline;
 }
 
-/* Lightbox modal gorseli */
 .lightbox-gorsel {
   width: 100%;
   border-radius: 6px;
 }
 
-/* Masaustu kirilma noktasi (>= 992px) */
 @media (min-width: 992px) {
   h1 {
     font-size: 2.25rem;
@@ -509,7 +482,6 @@ iframe {
   }
 }
 
-/* Mobil kirilma noktasi (<= 600px) */
 @media (max-width: 600px) {
   .site-header-ic {
     padding: 0.75rem 0.85rem;

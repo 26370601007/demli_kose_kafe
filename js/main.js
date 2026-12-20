@@ -1,7 +1,4 @@
-// Demli Kose Kafe - Basit JavaScript Islemleri
-
 document.addEventListener("DOMContentLoaded", function () {
-  // 1) Mobil menu acma / kapama (hamburger menu)
   const menuButonu = document.getElementById("menu-butonu");
   const ustMenu = document.getElementById("ust-menu");
 
@@ -12,8 +9,6 @@ document.addEventListener("DOMContentLoaded", function () {
       menuButonu.textContent = acikMi ? "Kapat" : "Menu";
     });
   }
-
-  // 2) Galeri gorseli buyutme penceresi (Lightbox / Bootstrap Modal)
   const galeriGorselleri = document.querySelectorAll(".galeri-oge img");
   const lightboxModalEl = document.getElementById("gorselModal");
   const lightboxImg = document.getElementById("lightboxImg");
@@ -31,8 +26,6 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
-
-  // 3) Rezervasyon formu basit kontrol ve bilgi mesaji
   const rezervasyonFormu = document.getElementById("rezervasyon-formu");
   const formBilgi = document.getElementById("form-bilgi");
 
@@ -59,8 +52,6 @@ document.addEventListener("DOMContentLoaded", function () {
         telefonInput.focus();
         return;
       }
-
-      // Yerel dosya acilisinda POST yontemi hata vermesin diye kisa bir onaydan sonra tesekkur sayfasina yonlendirir.
       olay.preventDefault();
       if (formBilgi) {
         formBilgi.className = "alert alert-success mt-3";
