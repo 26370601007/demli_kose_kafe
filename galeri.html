@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demli Köşe Kafe | Galeri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-ic">
+      <a href="index.html" class="marka-baglanti">
+        <img src="img/logo.svg" alt="Demli Köşe Kafe logosu" class="marka-logo">
+        <span>
+          <span class="marka-ad">Demli Köşe Kafe</span>
+          <span class="marka-slogan">Taze kavrulmuş kahve, sıcak mahalle sohbeti</span>
+        </span>
+      </a>
+      <button type="button" id="menu-butonu" class="menu-butonu" aria-controls="ust-menu" aria-expanded="false">Menü</button>
+      <nav id="ust-menu" class="ust-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hizmetler.html">Menü / Fiyatlar</a></li>
+          <li><a href="galeri.html" class="active">Galeri</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik-alani">
+      <div class="container">
+        <h1>Galeri</h1>
+        <p class="mb-0">Kafemizden ve mutfağımızdan kareler. Büyütmek için fotoğraflara tıklayabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="container">
+        <h2>Fotoğraflarımız</h2>
+        <div class="galeri-izgara mt-3">
+          <figure class="galeri-oge">
+            <img src="img/kafe-ic-mekan.jpg" alt="Demli Köşe Kafe iç mekan ve oturma alanı">
+            <figcaption>Aydınlık iç mekan ve ahşap masalar</figcaption>
+          </figure>
+          <figure class="galeri-oge">
+            <img src="img/latte.jpg" alt="Latte art desenli sıcak latte fincanı">
+            <figcaption>Taze çekilmiş espresso ile latte</figcaption>
+          </figure>
+          <figure class="galeri-oge">
+            <img src="img/turk-kahvesi.jpg" alt="Küçük fincanda sunulan espresso ve kahve">
+            <figcaption>Yoğun kavrulmuş espresso servisi</figcaption>
+          </figure>
+          <figure class="galeri-oge">
+            <img src="img/filtre-kahve.jpg" alt="Masada fincanlar ve filtre kahve sunumu">
+            <figcaption>Sabah kahvesi ve arkadaş buluşması</figcaption>
+          </figure>
+          <figure class="galeri-oge">
+            <img src="img/soguk-kahve.jpg" alt="Buzlu bardakta soğuk kahve içeceği">
+            <figcaption>Sıcak günler için buzlu kahve</figcaption>
+          </figure>
+          <figure class="galeri-oge">
+            <img src="img/tatli.jpg" alt="Fırından yeni çıkmış taze kruvasanlar">
+            <figcaption>Her sabah taze pişen kruvasan</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum pt-0">
+      <div class="container">
+        <h2>Kahve Demleme Videosu</h2>
+        <p>Filtre kahvenin adım adım nasıl demlendiğini aşağıdaki videodan izleyebilirsiniz.</p>
+        <div class="video-cerceve mt-3">
+          <iframe
+            src="https://www.youtube.com/embed/AI4ynXzkSQo"
+            title="Kahve demleme yöntemi videosu"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap Lightbox Modal -->
+  <div class="modal fade" id="gorselModal" tabindex="-1" aria-labelledby="gorselModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h5 mb-0" id="gorselModalLabel">Fotoğraf</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="img/latte.jpg" alt="Büyütülmüş galeri fotoğrafı" class="lightbox-gorsel">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-ic">
+      <p class="mb-0">&copy; 2026 Demli Köşe Kafe. Tüm hakları saklıdır.</p>
+      <p class="mb-0">
+        <a href="tel:+902645550142">0264 555 01 42</a> |
+        <a href="mailto:merhaba@demlikosekafe.com">merhaba@demlikosekafe.com</a> |
+        Görseller: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

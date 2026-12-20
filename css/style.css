@@ -1,0 +1,576 @@
+/*
+  Demli Kose Kafe - Ana Stil Dosyasi
+  Renk paleti ve temel duzen kurallari burada toplanmistir.
+*/
+
+/* Renk ve yazi degiskenleri */
+:root {
+  --koyu-kahve: #4a3222;
+  --orta-kahve: #6e4c36;
+  --karamel: #b88454;
+  --krem-arka-plan: #faf7f2;
+  --acik-kart: #ffffff;
+  --metin-renk: #2d241e;
+  --soluk-metin: #63574e;
+  --cizgi-renk: #e2d7ca;
+  --tablo-satir: #f4eee6;
+}
+
+/* Element seciciler */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  color: var(--metin-renk);
+  background-color: var(--krem-arka-plan);
+  line-height: 1.6;
+}
+
+/* Grup secici */
+h1,
+h2,
+h3 {
+  font-family: "Merriweather", Georgia, serif;
+  color: var(--koyu-kahve);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ust bolum ve menu (Flexbox) */
+.site-header {
+  background-color: var(--koyu-kahve);
+  border-bottom: 3px solid var(--karamel);
+}
+
+.site-header-ic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.9rem 0;
+}
+
+.marka-baglanti {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.marka-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+}
+
+.marka-ad {
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: block;
+  line-height: 1.2;
+}
+
+.marka-slogan {
+  font-size: 0.78rem;
+  color: #e9dccd;
+  display: block;
+}
+
+.menu-butonu {
+  display: none;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #d5c1ad;
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* Descendant secici */
+.ust-menu ul {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.ust-menu a {
+  display: block;
+  color: #f6efe7;
+  text-decoration: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+/* :hover pseudo-sinifi */
+.ust-menu a:hover {
+  background-color: var(--orta-kahve);
+  color: #ffffff;
+}
+
+/* Aktif sayfa sinifi */
+.ust-menu a.active {
+  background-color: var(--karamel);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ID secici - Ana sayfa giris banneri */
+#ana-banner {
+  background-color: #f1e9de;
+  border-bottom: 1px solid var(--cizgi-renk);
+  padding: 2.5rem 0;
+}
+
+.banner-gorsel {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--cizgi-renk);
+  object-fit: cover;
+  max-height: 360px;
+}
+
+/* Genel bolum ve butonlar */
+.bolum {
+  padding: 2.25rem 0;
+}
+
+.sayfa-baslik-alani {
+  background-color: #f1e9de;
+  border-bottom: 1px solid var(--cizgi-renk);
+  padding: 1.75rem 0;
+}
+
+.btn-kahve {
+  background-color: var(--koyu-kahve);
+  color: #ffffff;
+  border: 1px solid var(--koyu-kahve);
+  border-radius: 6px;
+  padding: 0.55rem 1.15rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.2s ease;
+}
+
+.btn-kahve:hover {
+  background-color: var(--orta-kahve);
+  border-color: var(--orta-kahve);
+  color: #ffffff;
+}
+
+.btn-cerceve {
+  background-color: transparent;
+  color: var(--koyu-kahve);
+  border: 1px solid var(--koyu-kahve);
+  border-radius: 6px;
+  padding: 0.55rem 1.15rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-cerceve:hover {
+  background-color: var(--koyu-kahve);
+  color: #ffffff;
+}
+
+/* Kart izgarasi (CSS Grid) */
+.kart-izgara {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.kart {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.kart:hover {
+  border-color: var(--karamel);
+  transform: translateY(-2px);
+}
+
+.kart img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.kart-icerik {
+  padding: 1.1rem;
+  flex-grow: 1;
+}
+
+.kart-icerik p {
+  color: var(--soluk-metin);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+/* Bilgi kutulari (Flexbox) */
+.bilgi-satiri {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bilgi-kutusu {
+  flex: 1 1 200px;
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+
+.bilgi-etiket {
+  font-weight: 700;
+  color: var(--koyu-kahve);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+/* Aside / yan not kutusu */
+.yan-not {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-left: 4px solid var(--karamel);
+  border-radius: 8px;
+  padding: 1.1rem 1.25rem;
+}
+
+/* Ekip kartlari (CSS Grid) */
+.ekip-izgara {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.ekip-karti {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  padding: 1.1rem;
+}
+
+.ekip-rol {
+  color: var(--karamel);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Fiyat tablosu (hizmetler.html) */
+.tablo-sarici {
+  overflow-x: auto;
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  background-color: var(--acik-kart);
+}
+
+.fiyat-tablo {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.fiyat-tablo th,
+.fiyat-tablo td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--cizgi-renk);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.fiyat-tablo thead th {
+  background-color: var(--koyu-kahve);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.fiyat-tablo tbody tr:nth-child(even) {
+  background-color: var(--tablo-satir);
+}
+
+.fiyat-tablo tbody tr:hover {
+  background-color: #ede2d4;
+}
+
+.fiyat-tablo .kategori-satiri td {
+  background-color: #e6d7c4;
+  color: var(--koyu-kahve);
+  font-weight: 700;
+  font-family: "Merriweather", Georgia, serif;
+}
+
+.fiyat-tablo tfoot td {
+  background-color: #f8f3ec;
+  color: var(--soluk-metin);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.fiyat-sutun {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--koyu-kahve);
+}
+
+/* Galeri (CSS Grid) */
+.galeri-izgara {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.galeri-oge {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0;
+}
+
+.galeri-oge img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.galeri-oge:hover img {
+  transform: scale(1.03);
+}
+
+.galeri-oge figcaption {
+  padding: 0.7rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--soluk-metin);
+}
+
+/* Video alani */
+.video-cerceve {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.video-cerceve iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Harita alani */
+.harita-cerceve {
+  width: 100%;
+  height: 300px;
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.harita-cerceve iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ID secici - Iletisim formu kutusu */
+#rezervasyon-formu {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.iletisim-kutu {
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-radius: 8px;
+  padding: 1.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.iletisim-kutu a {
+  color: var(--koyu-kahve);
+}
+
+.iletisim-kutu a:hover {
+  color: var(--karamel);
+}
+
+/* Tesekkur karti */
+.tesekkur-kutu {
+  max-width: 600px;
+  margin: 2rem auto;
+  background-color: var(--acik-kart);
+  border: 1px solid var(--cizgi-renk);
+  border-top: 4px solid var(--karamel);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Alt bilgi (Footer) */
+.site-footer {
+  background-color: var(--koyu-kahve);
+  color: #efe5d9;
+  padding: 1.5rem 0;
+  margin-top: 2.5rem;
+  border-top: 3px solid var(--karamel);
+}
+
+.footer-ic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: #f3d2b3;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Lightbox modal gorseli */
+.lightbox-gorsel {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Masaustu kirilma noktasi (>= 992px) */
+@media (min-width: 992px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  .bolum {
+    padding: 2.75rem 0;
+  }
+}
+
+/* Mobil kirilma noktasi (<= 600px) */
+@media (max-width: 600px) {
+  .site-header-ic {
+    padding: 0.75rem 0.85rem;
+    gap: 0.65rem;
+  }
+
+  .marka-baglanti {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .marka-ad {
+    font-size: 1.05rem;
+  }
+
+  .marka-slogan {
+    font-size: 0.72rem;
+  }
+
+  .menu-butonu {
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .ust-menu {
+    width: 100%;
+    display: none;
+  }
+
+  .ust-menu.acik {
+    display: block;
+  }
+
+  .ust-menu ul {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .kart-izgara,
+  .galeri-izgara,
+  .ekip-izgara {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-ic {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  #rezervasyon-formu {
+    padding: 1.1rem;
+  }
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demli Köşe Kafe | İletişim ve Rezervasyon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-ic">
+      <a href="index.html" class="marka-baglanti">
+        <img src="img/logo.svg" alt="Demli Köşe Kafe logosu" class="marka-logo">
+        <span>
+          <span class="marka-ad">Demli Köşe Kafe</span>
+          <span class="marka-slogan">Taze kavrulmuş kahve, sıcak mahalle sohbeti</span>
+        </span>
+      </a>
+      <button type="button" id="menu-butonu" class="menu-butonu" aria-controls="ust-menu" aria-expanded="false">Menü</button>
+      <nav id="ust-menu" class="ust-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hizmetler.html">Menü / Fiyatlar</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="iletisim.html" class="active">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik-alani">
+      <div class="container">
+        <h1>İletişim ve Rezervasyon</h1>
+        <p class="mb-0">Masa ayırtmak veya soru sormak için aşağıdaki formu doldurabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <form id="rezervasyon-formu" action="tesekkurler.html" method="post">
+              <h2>Masa Rezervasyon Formu</h2>
+              <p class="text-muted small">Yıldız (*) ile işaretli alanların doldurulması zorunludur.</p>
+
+              <div class="mb-3">
+                <label for="adsoyad" class="form-label">Ad Soyad *</label>
+                <input type="text" id="adsoyad" name="adsoyad" class="form-control" placeholder="Örn: Ahmet Yılmaz" required>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6 mb-3">
+                  <label for="eposta" class="form-label">E-posta *</label>
+                  <input type="email" id="eposta" name="eposta" class="form-control" placeholder="ornek@eposta.com" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="telefon" class="form-label">Telefon * (05XXXXXXXXX)</label>
+                  <input type="tel" id="telefon" name="telefon" class="form-control" placeholder="05551234567" pattern="05[0-9]{9}" required>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-4 mb-3">
+                  <label for="tarih" class="form-label">Tarih *</label>
+                  <input type="date" id="tarih" name="tarih" class="form-control" required>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="saat" class="form-label">Saat *</label>
+                  <input type="time" id="saat" name="saat" class="form-control" required>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="kisi" class="form-label">Kişi Sayısı *</label>
+                  <input type="number" id="kisi" name="kisi" class="form-control" min="1" max="12" value="2" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="hizmet" class="form-label">Hizmet / Masa Seçimi *</label>
+                <select id="hizmet" name="hizmet" class="form-select" required>
+                  <option value="">Lütfen seçim yapın</option>
+                  <option value="pencere">Pencere Kenarı Masa</option>
+                  <option value="calisma">Sessiz Çalışma Masası</option>
+                  <option value="grup">Grup Masası (4–12 Kişi)</option>
+                  <option value="bahce">Bahçe / Teras Alanı</option>
+                </select>
+              </div>
+
+              <fieldset class="mb-3">
+                <legend class="col-form-label pt-0">Tercih Edilen İletişim Yolu</legend>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="iletisim_yolu" id="yol_telefon" value="telefon" checked>
+                  <label class="form-check-label" for="yol_telefon">Telefon</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="iletisim_yolu" id="yol_eposta" value="eposta">
+                  <label class="form-check-label" for="yol_eposta">E-posta</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="iletisim_yolu" id="yol_sms" value="sms">
+                  <label class="form-check-label" for="yol_sms">SMS</label>
+                </div>
+              </fieldset>
+
+              <div class="mb-3">
+                <label for="notlar" class="form-label">Ek Notunuz (en fazla 300 karakter)</label>
+                <textarea id="notlar" name="notlar" class="form-control" rows="3" maxlength="300" placeholder="Özel isteğiniz veya notunuz varsa yazabilirsiniz..."></textarea>
+              </div>
+
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="kvkk" name="kvkk" required>
+                <label class="form-check-label" for="kvkk">
+                  Kişisel verilerimin rezervasyon talebim için işlenmesini ve benimle iletişime geçilmesini kabul ediyorum. *
+                </label>
+              </div>
+
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn-kahve">Gönder</button>
+                <button type="reset" class="btn-cerceve">Temizle</button>
+              </div>
+
+              <div id="form-bilgi" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="iletisim-kutu">
+              <h2>İletişim Bilgilerimiz</h2>
+              <p class="mb-2"><strong>Adres:</strong> Arabacıalanı Mah. Mehmet Akif Cad. No: 18, Serdivan / Sakarya</p>
+              <p class="mb-2"><strong>Telefon:</strong> <a href="tel:+902645550142">0264 555 01 42</a></p>
+              <p class="mb-2"><strong>E-posta:</strong> <a href="mailto:merhaba@demlikosekafe.com">merhaba@demlikosekafe.com</a></p>
+              <p class="mb-2"><strong>Instagram:</strong> <a href="https://www.instagram.com" target="_blank" rel="noopener">@demlikosekafe</a></p>
+              <p class="mb-0"><strong>Saatler:</strong> Hafta içi 08.00 – 23.00 / Hafta sonu 09.00 – 23.30</p>
+            </div>
+
+            <div class="iletisim-kutu">
+              <h3>Konumumuz</h3>
+              <div class="harita-cerceve mt-2">
+                <iframe
+                  title="Demli Köşe Kafe harita konumu"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=30.3400%2C40.7680%2C30.3750%2C40.7900&amp;layer=mapnik&amp;marker=40.7790%2C30.3575"
+                  loading="lazy">
+                </iframe>
+              </div>
+              <p class="small text-muted mt-2 mb-0">
+                <a href="https://www.openstreetmap.org/?mlat=40.7790&amp;mlon=30.3575#map=15/40.7790/30.3575" target="_blank" rel="noopener">Haritayı büyük pencerede aç</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-ic">
+      <p class="mb-0">&copy; 2026 Demli Köşe Kafe. Tüm hakları saklıdır.</p>
+      <p class="mb-0">
+        <a href="tel:+902645550142">0264 555 01 42</a> |
+        <a href="mailto:merhaba@demlikosekafe.com">merhaba@demlikosekafe.com</a> |
+        Görseller: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
